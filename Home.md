@@ -8,6 +8,11 @@ Coworkers는 여러 사람이 하나의 그룹을 만들어 할 일(Task)을 공
 
 <br>
 
+## 🎯 프로젝트 목표
+팀 단위의 작업을 투명하게 공유하고 효율적인 협업을 지원하는 것이 Coworkers의 핵심 목표입니다.
+
+<br>
+
 ## ✨ 주요 기능
 
 - **팀 페이지** – 팀의 진행 현황, 멤버 목록, 할 일 요약을 한눈에 확인  
@@ -19,17 +24,12 @@ Coworkers는 여러 사람이 하나의 그룹을 만들어 할 일(Task)을 공
 
 <br>
 
-## 🎯 프로젝트 목표
-팀 단위의 작업을 투명하게 공유하고 효율적인 협업을 지원하는 것이 Coworkers의 핵심 목표입니다.
-
-<br>
-
 ## 👥 팀 소개
 
 | 팀장 | 팀원 | 팀원 | 팀원 | 팀원 |
 |:---:|:---:|:---:|:---:|:---:|
 | <img src="https://github.com/user-attachments/assets/a4e8ef70-0d5e-444c-8713-eafa8f8f7865" width="100"/> | <img src="MEMBER3_IMAGE_URL" width="90"/> | <img width="104" height="101" alt="IMG_2343 3" src="https://github.com/user-attachments/assets/177f5224-7f78-484f-800c-4858a14b91c6" /> | <img src="MEMBER3_IMAGE_URL" width="90"/> | <img src="MEMBER4_IMAGE_URL" width="90"/> |
-| **황휘태** <br> FE | **김준열** <br> FE | **김진혁** <br> FE | **정철종** <br> FE | **한장희** <br> FE |
+| [**황휘태**](https://github.com/huuitae) <br> FE | [**김준열**](https://github.com/junye0l) <br> FE | [**김진혁**](https://github.com/JinHyuk-Kim66) <br> FE | [**정철종**](https://github.com/onesiin) <br> FE | [**한장희**](https://github.com/leohan6540) <br> FE |
 
 <br>
 
