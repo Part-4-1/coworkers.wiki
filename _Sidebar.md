@@ -1,4 +1,4 @@
-## 🌈 뽐내기
+## 트러플 슈팅
 
 - [휘태](https://github.com/Part-4-1/coworkers/wiki/%ED%9C%98%ED%83%9C)  
 - [준열](https://github.com/Part-4-1/coworkers/wiki/%EC%A4%80%EC%97%B4)  
