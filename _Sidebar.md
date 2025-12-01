@@ -3,5 +3,5 @@
 - [휘태](https://github.com/Team-3-2/WHYNE/wiki/%EC%A4%80%EC%97%B4)  
 - [준열](https://github.com/Team-3-2/WHYNE/wiki/%ED%9C%98%ED%83%9C)  
 - [진혁](https://github.com/Team-3-2/WHYNE/wiki/%EC%97%B0%EC%88%98)  
-- [장희](https://github.com/Team-3-2/WHYNE/wiki/%EC%A7%80%EA%B6%8C)
+- [장희](https://github.com/Part-4-1/coworkers/wiki/%EC%9E%A5%ED%9D%AC)
 - [철종](https://github.com/Team-3-2/WHYNE/wiki/%EC%A7%80%EA%B6%8C)
